@@ -151,7 +151,7 @@ export const de: TranslationKeys = {
 
   // Cookie consent banner
   cookieConsent: {
-    message: 'Diese Website verwendet Cookies für Analysen und personalisierte Werbung. Durch Klicken auf „Akzeptieren" stimmen Sie der Verwendung aller Cookies zu.',
+    message: 'Diese Website verwendet Cookies für Analysen. Durch Klicken auf „Akzeptieren" stimmen Sie der Verwendung aller Cookies zu.',
     accept: 'Akzeptieren',
     decline: 'Ablehnen',
     learnMore: 'Mehr erfahren',
@@ -600,7 +600,7 @@ export const de: TranslationKeys = {
   // Privacy Policy page
   privacyPolicy: {
     title: 'Datenschutzerklärung',
-    lastUpdated: 'Zuletzt aktualisiert: April 2026',
+    lastUpdated: 'Zuletzt aktualisiert: Dezember 2026',
     intro: 'Simply Millets („wir", „uns" oder „unser") verpflichtet sich zum Schutz Ihrer Privatsphäre. Diese Datenschutzerklärung erläutert, wie wir Informationen erheben, nutzen und schützen, wenn Sie simplymillets.com besuchen.',
     informationWeCollectTitle: 'Erhobene Daten',
     informationWeCollectText: 'Wir erheben keine personenbezogenen Daten wie Namen, E-Mail-Adressen oder Telefonnummern. Unsere Website ist rein informativ und erfordert keine Registrierung oder Anmeldung. Wir erheben möglicherweise anonyme Nutzungsdaten über Analysetools, darunter besuchte Seiten, Verweildauer, Browsertyp, Gerätetyp und ungefähren Standort.',
@@ -610,8 +610,6 @@ export const de: TranslationKeys = {
     cookiesText: 'Unsere Website verwendet möglicherweise Cookies und ähnliche Technologien für Analysezwecke, zur Speicherung Ihrer Spracheinstellung und zur Aktivierung des dunklen Modus. Sie können Cookies über Ihre Browsereinstellungen steuern. Das Deaktivieren von Cookies beeinträchtigt die Kernfunktionalität unserer Website nicht.',
     thirdPartyTitle: 'Drittanbieter',
     thirdPartyText: 'Wir nutzen möglicherweise Drittanbieter wie Vercel für das Hosting und Google Analytics zur Analyse des Datenverkehrs. Diese Dienste erheben möglicherweise anonyme Daten gemäß ihren jeweiligen Datenschutzrichtlinien. Wir verkaufen, handeln oder teilen keine Daten mit Dritten zu Werbezwecken.',
-    advertisingTitle: 'Werbung',
-    advertisingText: 'Diese Website zeigt Werbeanzeigen an, die von Google AdSense bereitgestellt werden. Google und seine Werbepartner können Cookies verwenden, um personalisierte Werbung basierend auf Ihrem Surfverhalten anzuzeigen. Sie können personalisierte Werbung über die Google-Anzeigeneinstellungen deaktivieren.',
     dataSecurityTitle: 'Datensicherheit',
     dataSecurityText: 'Unsere Website wird über HTTPS bereitgestellt, um eine sichere Kommunikation zu gewährleisten. Da wir keine personenbezogenen Daten erheben, besteht ein minimales Risiko für Ihre Privatsphäre. Wir treffen angemessene Maßnahmen zum Schutz der Integrität unserer Website und der von unseren Analysetools verarbeiteten Daten.',
     yourRightsTitle: 'Ihre Rechte',
@@ -626,7 +624,7 @@ export const de: TranslationKeys = {
   // Disclaimer page
   disclaimerPage: {
     title: 'Haftungsausschluss',
-    lastUpdated: 'Zuletzt aktualisiert: April 2026',
+    lastUpdated: 'Zuletzt aktualisiert: Dezember 2026',
     intro: 'Bitte lesen Sie diesen Haftungsausschluss sorgfältig, bevor Sie die Informationen auf dieser Website nutzen.',
     healthDisclaimerTitle: 'Gesundheits- und medizinischer Haftungsausschluss',
     healthDisclaimerText: 'Diese Website bietet allgemeine Ernährungsinformationen über Hirse ausschließlich zu Bildungszwecken. Der Inhalt ist nicht als medizinische Beratung, Diagnose oder Behandlung gedacht. Konsultieren Sie immer einen qualifizierten Arzt, bevor Sie Ihre Ernährung ändern.',
@@ -639,7 +637,7 @@ export const de: TranslationKeys = {
     consultProfessionalTitle: 'Konsultieren Sie eine qualifizierte Fachkraft',
     consultProfessionalText: 'Bevor Sie wesentliche Ernährungsumstellungen vornehmen — besonders bei Diabetes, Schilddrüsenerkrankungen, Nierenerkrankungen, Zöliakie oder Glutenunverträglichkeit, Schwangerschaft, oder bei der Ernährung von Säuglingen und Kleinkindern — konsultieren Sie einen Diätassistenten, Ihren Arzt oder einen qualifizierten Ayurveda-Praktiker. Diese Website ersetzt keine personalisierte medizinische oder ernährungswissenschaftliche Beratung.',
     affiliateDisclosureTitle: 'Kommerzielle und Affiliate-Offenlegung',
-    affiliateDisclosureText: 'Simply Millets nimmt derzeit an keinen Affiliate-Programmen für die genannten Produkte oder Zutaten teil. Falls sich dies ändert, werden betroffene Seiten deutlich gekennzeichnet. Wir zeigen Werbung über Google AdSense an; diese Anzeigen werden von Drittanbietern ausgeliefert und stellen keine Empfehlung von Simply Millets dar.',
+    affiliateDisclosureText: 'Simply Millets nimmt derzeit an keinen Affiliate-Programmen für die genannten Produkte oder Zutaten teil. Falls sich dies ändert, werden betroffene Seiten deutlich gekennzeichnet.',
   },
 
   // Contact page

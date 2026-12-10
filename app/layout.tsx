@@ -91,9 +91,6 @@ export const metadata: Metadata = {
     statusBarStyle: 'default',
     title: 'Millets Guide',
   },
-  other: {
-    'google-adsense-account': 'ca-pub-5986156458101759',
-  },
 };
 
 export const viewport: Viewport = {
